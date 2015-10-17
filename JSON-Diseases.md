@@ -1,4 +1,6 @@
-JSON-created diseases are new as of DiseaseCraft 2. This new feature allows for modpack/map creators or anyone create/remove diseases for/from their game to 
+JSON-created diseases are new as of DiseaseCraft 2. This new feature allows for modpack/map creators or anyone create/remove diseases for/from their game to create their own diseases for whatever they so choose.
+
+The diseases JSON file is an array of JSON objects with the following properties:
 
 | JSON Property | What It Means | Examples | Default |
 | ------------- | ------------- | -------- | ------- |
